@@ -1,0 +1,19 @@
+<main>
+    <h1>Update</h1>
+    
+    <form action="index.php?route=check_update_user&user_id=<?= $data["user"]->getId() ?>" method="post">
+        <fieldset>
+            <label for="first-name">Prénom</label>
+            <input id="first-name" type="text" name="first-name" value="<?= $data["user"]->getFirstName() ?>" required />
+        </fieldset>
+        <fieldset>
+            <label for="last-name">Nom</label>
+            <input id="last-name" type="text" name="last-name" value="<?= $data["user"]->getLastName() ?>" required />
+        </fieldset>
+        <fieldset>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" value="<?= $data["user"]->getEmail() ?>" required />
+        </fieldset>
+        <button type="submit">Modifier</button>
+    </form>
+</main>

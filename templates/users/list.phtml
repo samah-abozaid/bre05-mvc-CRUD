@@ -1,0 +1,19 @@
+
+<main>
+    <h1>Liste des Utilisateurs</h1>
+    
+    <a href="index.php?route=create_user">Ajout d'un nouvel utilisateur</a>
+    
+    <ul>
+        <?php foreach($data["users"] as $user) { ?>
+            <li>
+                <?= "{$user->getFirstName()} {$user->getLastName()} ({$user->getEmail()})" ?>
+                <ul>
+                    <li><a href="index.php?route=show_user">Voir les détails</a></li>
+                    <li><a href="index.php?route=update_user&user_id=<?= $user->getId() ?>">Modifier</a></li>
+                    <li><a href="index.php?route=delete_user">Supprimer</a></li>
+                </ul>
+            </li>
+        <?php } ?>
+    </ul>
+</main>
